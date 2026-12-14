@@ -1,8 +1,10 @@
 # IKXI · Подписать листы в Revit 2026
 
+[![Скачать IKXI для Revit 2026 (ZIP)](docs/media/download.svg)](https://github.com/mnxksu/ikxi-revit-2026/releases/latest/download/IKXI-Revit-2026.zip)
+
 **IKXI** расставляет заголовки на листах выбранного альбома. Плагин берёт название каждого листа без номера и создаёт обычный текст Revit. При желании к названию можно добавить масштаб вида, например «Главный фасад (М 1:50)». Штамп и имя листа остаются без изменений.
 
-**[Скачать IKXI-Revit-2026.zip](https://github.com/mnxksu/ikxi-revit-2026/releases/latest/download/IKXI-Revit-2026.zip)** · [Страница релиза](https://github.com/mnxksu/ikxi-revit-2026/releases/latest)
+[Страница релиза и контрольная сумма](https://github.com/mnxksu/ikxi-revit-2026/releases/latest)
 
 Для полной версии **Autodesk Revit 2026** на **Windows x64**. Работает без интернета, Python и pyRevit. Revit LT не поддерживается.
 

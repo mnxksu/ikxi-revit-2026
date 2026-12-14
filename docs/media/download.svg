@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="56" viewBox="0 0 300 56">
+  <title>Скачать IKXI для Revit 2026 в формате ZIP</title>
+  <rect width="300" height="56" rx="10" fill="#155BC7"/>
+  <path d="M31 15v17m-8-8 8 8 8-8M19 33v6h24v-6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="58" y="35" fill="#fff" font-family="Arial, sans-serif" font-weight="bold" font-size="20">Скачать IKXI</text>
+  <rect x="225" y="13" width="59" height="30" rx="6" fill="#fff"/>
+  <text x="254.5" y="34" fill="#155BC7" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold">ZIP</text>
+</svg>
